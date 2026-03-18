@@ -2,6 +2,8 @@
 
 A PowerShell script deployed to consolidate an entire git repository into a single text file. Designed to provide comprehensive project context to AI assistants and LLMs.
 
+> ## I suggest using `https://claude-plugins.dev/skills/%40einverne/dotfiles/repomix?utm_source=openai` instead. It's a lot more safe to use.
+
 ## Features
 
 - Respects `.gitignore` rules automatically by utilizing `git ls-files`.
